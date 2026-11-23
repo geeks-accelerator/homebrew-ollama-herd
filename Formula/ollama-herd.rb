@@ -3,8 +3,8 @@ class OllamaHerd < Formula
 
   desc "Smart multimodal router for Ollama — LLM, image, STT, and embeddings across your device fleet"
   homepage "https://ollamaherd.com"
-  url "https://files.pythonhosted.org/packages/d5/dd/9bf75cf4fbfbca9c4ef99bcfeb2fe63c4515a50efc81dfe3c40b144f78fc/ollama_herd-0.12.12.tar.gz"
-  sha256 "34b5a74e042c56489526784dae3c9eb51103f9ac7d2106756a737584ff158efb"
+  url "https://files.pythonhosted.org/packages/79/04/cadca0bd0d54d0c0feb0f6feb5044520b656d85f06c662f4ddd27424014a/ollama_herd-0.12.13.tar.gz"
+  sha256 "aaa3730e10a2f6e688380fccc6d2b11de8b6cc15edf5f16f5864e9636499b510"
   license "MIT"
 
   depends_on "python@3.12"
@@ -36,8 +36,8 @@ class OllamaHerd < Formula
   end
 
   resource "certifi" do
-    url "https://files.pythonhosted.org/packages/fd/11/b524cbd9bbdaca58608e4cf4053fd463417549e1959fa8d3aa18319f9555/certifi-2026.10.23.tar.gz"
-    sha256 "a9895e6e2758b371e0545e321a3a8fd1fcfd9829ada8824a936dfb16aaaf36cd"
+    url "https://files.pythonhosted.org/packages/51/33/4cd27639502f010084bcef7a2036391dd637439901341ce1a530f36f6e51/certifi-2026.11.20.tar.gz"
+    sha256 "af1cb240a8133f105aa52684a3a3258339d7f2fd0bd4e2812698ff5cf5588c4e"
   end
 
   resource "charset-normalizer" do
@@ -141,8 +141,8 @@ class OllamaHerd < Formula
   end
 
   resource "PyYAML" do
-    url "https://files.pythonhosted.org/packages/05/8e/961c0007c59b8dd7729d542c61a4d537767a59645b82a0b521206e1e25c2/pyyaml-6.0.3.tar.gz"
-    sha256 "d76623373421df22fb4cf8817020cbb7ef15c725b9d5e45f17e189bfc384190f"
+    url "https://files.pythonhosted.org/packages/76/b8/c0b780928e2fb1c87e9e375818c6f121da2398b071012d1747be300b83f4/pyyaml-6.0.4.tar.gz"
+    sha256 "e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a"
   end
 
   resource "regex" do
