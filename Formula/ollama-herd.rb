@@ -3,8 +3,8 @@ class OllamaHerd < Formula
 
   desc "Smart multimodal router for Ollama — LLM, image, STT, and embeddings across your device fleet"
   homepage "https://ollamaherd.com"
-  url "https://files.pythonhosted.org/packages/26/48/8c445b6981a83644dd23862a3cfc5a4c86e0f049a8a741d6b758c79640a7/ollama_herd-0.12.14.tar.gz"
-  sha256 "eb0f5a1e9556a9642d0c0fc4d0d04a7b63e8eec57af53caa84e61dc23d6c52ca"
+  url "https://files.pythonhosted.org/packages/60/9c/aa5a27fd1316652ecb6be748b411f30eb37ce1cd352ebd5c8dd2192cafe3/ollama_herd-0.12.15.tar.gz"
+  sha256 "b67b468530a7708b5213a5bedb72d880b0e0dba89aaf3f7e0edb208137931cf5"
   license "MIT"
 
   depends_on "python@3.12"
